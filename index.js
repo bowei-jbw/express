@@ -1,2 +1,11 @@
+/**
+ * Module dependencies.
+ */
 
-module.exports = require('./lib/express');
+var express = require('./lib/express');
+
+/**
+ * Expose `express`.
+ */
+
+module.exports = express;
