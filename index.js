@@ -1,11 +1,11 @@
 /**
- * Module dependencies.
+ * モジュール依存関係
  */
 
 var express = require('./lib/express');
 
 /**
- * Expose `express`.
+ * `express` をエクスポート
  */
 
 module.exports = express;
