@@ -1,2 +1,11 @@
+/**
+ * モジュール依存関係
+ */
 
-module.exports = require('./lib/express');
+var express = require('./lib/express');
+
+/**
+ * `express` をエクスポート
+ */
+
+module.exports = express;
